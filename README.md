@@ -33,7 +33,13 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-Place `Telco-Customer-Churn.csv` at `data/raw/Telco-Customer-Churn.csv`. The dataset is not tracked by Git. Its original copy and the prior notebooks remain in the separate `Customer Churn v0` folder; obtain the dataset from its original source before reproducing this project on another machine.
+### Dataset source
+
+The project uses the [Telco Customer Churn dataset on Kaggle by BlastChar](https://www.kaggle.com/datasets/blastchar/telco-customer-churn). Kaggle describes the data as customer, service, account, and demographic information for churn analysis, and attributes the context to IBM Sample Data Sets. Download the dataset from Kaggle and place its CSV at `data/raw/Telco-Customer-Churn.csv` (the Kaggle download may use the filename `WA_Fn-UseC_-Telco-Customer-Churn.csv`). The raw file is excluded from Git.
+
+Kaggle's dataset page states “Data files © Original Authors”; it does not identify an open license in the page content reviewed for this project. Check the current Kaggle dataset terms and original-author conditions before redistribution. For reproducibility, record the downloaded version/date and retain the source attribution.
+
+The earlier copy and prior notebooks remain in the separate `Customer Churn v0` folder. The project treats Kaggle as its acquisition source and IBM Sample Data Sets as the attribution given by that Kaggle page; further provenance details, including collection period, remain to be verified.
 
 ## Methodology
 

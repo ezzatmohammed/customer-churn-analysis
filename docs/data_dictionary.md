@@ -1,6 +1,10 @@
 # Data dictionary
 
-The previous notebook describes 21 source columns. This is a preliminary inventory based on the standard Telco Customer Churn schema. The Phase 1 notebook is intended to check the actual CSV columns, values, and stored types. Until those outputs are reviewed, definitions and category semantics remain preliminary and should be verified against authoritative dataset documentation where available.
+## Source and provenance
+
+The acquisition source for this project is the [Telco Customer Churn dataset on Kaggle by BlastChar](https://www.kaggle.com/datasets/blastchar/telco-customer-churn). The Kaggle description says each row represents a customer, describes churn, services, account, and demographic fields, attributes its context to IBM Sample Data Sets, and links an IBM article about a newer version. Kaggle describes the raw file as 7,043 rows and 21 columns; the local CSV still needs to be checked by running the Phase 1 notebook.
+
+The previous notebook describes 21 source columns. This remains a preliminary inventory until checked against the actual CSV. The Kaggle page labels the data files “© Original Authors” but does not state an open license in the page content reviewed. Do not redistribute the CSV until the current terms and original-author conditions have been confirmed. The collection period and original collection methodology are not established by the information reviewed so far.
 
 | Field | Preliminary interpretation | Type to verify |
 |---|---|---|

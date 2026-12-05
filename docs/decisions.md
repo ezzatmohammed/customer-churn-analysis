@@ -23,3 +23,9 @@
 **Decision:** The data-understanding notebook reports schema and quality diagnostics but does not alter the raw dataset or make cleaning choices.
 
 **Reason:** We need to inspect the evidence and understand unusual values before choosing how to handle them. This keeps data understanding separate from cleaning and avoids encoding unreviewed assumptions as transformations.
+
+## 2026-12-05 — Record Kaggle as the dataset acquisition source
+
+**Decision:** Cite the BlastChar Telco Customer Churn Kaggle dataset as this project's acquisition source and preserve the attribution to IBM Sample Data Sets stated on that page.
+
+**Reason:** This is the source URL supplied for the local dataset. Kaggle's page labels the files “© Original Authors,” so the repository documents the attribution and asks users to confirm current terms before redistributing raw data. The collection period and complete provenance remain unverified.

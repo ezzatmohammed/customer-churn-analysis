@@ -28,7 +28,8 @@ Pending. Add concise tables or values only after running the notebook and checki
 - Are any repeated rows exact duplicate records, repeated IDs, or merely identical feature profiles for different customers?
 - Which raw `TotalCharges` values fail numeric conversion, and how do they relate to tenure and other fields?
 - Are target values complete and limited to expected categories?
-- What are the dataset's source, collection period, and applicable terms of use?
+- What are the collection period and original collection methodology? The project acquisition source is the [Kaggle dataset by BlastChar](https://www.kaggle.com/datasets/blastchar/telco-customer-churn), which attributes context to IBM Sample Data Sets; this does not by itself establish those details.
+- What terms apply to using or redistributing the source data? Kaggle labels the files “© Original Authors”; verify current terms before redistribution.
 - Do category levels and numeric ranges match the documented schema?
 
 ## Phase exit criteria

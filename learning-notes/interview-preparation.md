@@ -37,6 +37,10 @@ Missingness may be encoded as a parser-recognized null, an empty string, whitesp
 
 A stored dtype describes representation, not necessarily analytical meaning. For example, a 0/1 column may represent two categories even though it is numeric. Conversely, a numeric quantity stored as text may need conversion after its unusual values are understood.
 
+### Dataset provenance and reuse
+
+Record both where a project obtained a dataset and what the dataset page says about its original attribution. Those are related but not identical: a Kaggle copy can be the acquisition source while naming IBM Sample Data Sets as the source context. Dataset availability does not automatically grant permission to redistribute it. Check the current terms and retain attribution.
+
 ### Interview prompts
 
 - What is the unit of observation in this dataset, and how would you verify it?

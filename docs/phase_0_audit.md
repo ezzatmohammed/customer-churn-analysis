@@ -2,6 +2,8 @@
 
 Audit source: files in `D:\Customer Churn v0`. These originals have not been edited.
 
+Dataset source identified after the initial audit: [Telco Customer Churn on Kaggle by BlastChar](https://www.kaggle.com/datasets/blastchar/telco-customer-churn). Kaggle attributes its context to IBM Sample Data Sets and links to an IBM article about a newer version. Kaggle states “Data files © Original Authors”; redistribution terms and full provenance still need confirmation.
+
 ## Files inspected
 
 - `CustomerChurn.ipynb`: 42 cells. A customer churn analysis notebook that reads the Telco CSV, drops `customerID`, converts `TotalCharges` with coercion, computes descriptive summaries and quality checks, and makes univariate and grouped exploratory plots.

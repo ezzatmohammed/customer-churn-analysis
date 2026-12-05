@@ -1,6 +1,6 @@
 # Data dictionary
 
-The previous notebook describes 21 source columns. This is a preliminary inventory based on the standard Telco Customer Churn schema and must be checked against the supplied CSV before analysis. Definitions and category semantics remain to be verified against a source or data documentation.
+The previous notebook describes 21 source columns. This is a preliminary inventory based on the standard Telco Customer Churn schema. The Phase 1 notebook is intended to check the actual CSV columns, values, and stored types. Until those outputs are reviewed, definitions and category semantics remain preliminary and should be verified against authoritative dataset documentation where available.
 
 | Field | Preliminary interpretation | Type to verify |
 |---|---|---|

@@ -4,7 +4,7 @@ An end-to-end study of customer churn in a telecommunications dataset. The proje
 
 ## Project status
 
-Phase 0 repository setup is in progress. Previous notebooks have been audited, but their data-quality counts and exploratory observations have not yet been independently revalidated. No statistical tests or predictive models have been completed in this repository.
+Phase 0 repository setup has been completed locally. Phase 1 is in progress in [`notebooks/01_data_understanding.ipynb`](notebooks/01_data_understanding.ipynb). Previous notebook outputs have not yet been independently revalidated against the raw CSV. No statistical tests or predictive models have been completed in this repository.
 
 ## Questions
 
@@ -37,7 +37,7 @@ Place `Telco-Customer-Churn.csv` at `data/raw/Telco-Customer-Churn.csv`. The dat
 
 ## Methodology
 
-Work will proceed through data understanding, cleaning, exploratory analysis, statistical analysis, feature engineering, model development, evaluation, and business recommendations. Transformations learned from data will be fitted using training data only. Statistical and predictive claims will be documented with their assumptions and limitations.
+Work will proceed through data understanding, cleaning, exploratory analysis, statistical analysis, feature engineering, model development, evaluation, and business recommendations. The Phase 1 notebook checks schema, target labels, missing and blank values, identifier repetition, duplicate records and profiles, category levels, and possible numeric conversion issues. It is diagnostic and does not clean the data. Results must be reviewed and summarized in `docs/phase_1_data_understanding.md` before proceeding. Transformations learned from data will be fitted using training data only. Statistical and predictive claims will be documented with their assumptions and limitations.
 
 ## Limitations
 

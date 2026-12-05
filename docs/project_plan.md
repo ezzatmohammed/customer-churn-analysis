@@ -10,8 +10,8 @@
 
 ## Phases
 
-1. **Repository setup and audit** — audit previous work, establish structure, document data acquisition and project status. In progress.
-2. **Data understanding** — verify provenance, schema, target meaning, data types, missingness, uniqueness, and quality.
+1. **Repository setup and audit** — audit previous work, establish structure, document data acquisition and project status. Initial setup and audit are documented; repository synchronization should be verified in Git.
+2. **Data understanding** — verify provenance, schema, target meaning, data types, missingness, uniqueness, and quality. In progress; see `notebooks/01_data_understanding.ipynb`. Run it from the repository root or `notebooks/`, review its outputs, and summarize verified evidence and unresolved questions in `docs/phase_1_data_understanding.md` before closing the phase.
 3. **Cleaning** — investigate issues and justify any transformations or exclusions.
 4. **EDA** — quantify churn rates with correct denominators and explore relevant numerical and categorical patterns.
 5. **Statistical analysis** — define hypotheses, check assumptions, report uncertainty and effect sizes, and distinguish practical from statistical importance.

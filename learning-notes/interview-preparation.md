@@ -22,3 +22,24 @@ A group with many churned customers may simply be large. The within-group churn 
 - Why can a count plot give a misleading impression of churn risk across differently sized groups?
 - What would you verify before deciding how to handle missing `TotalCharges` values?
 - Why does an observed association between contract type and churn not prove that contract type causes churn?
+
+## Phase 1: understanding the raw data
+
+### Unit of observation and identifier
+
+Before analysis, state what one row represents. An identifier can help detect repeated records and support investigation, while still being excluded from predictive features. A row with the same feature values as another row does not necessarily represent the same entity.
+
+### Missing values and blank strings
+
+Missingness may be encoded as a parser-recognized null, an empty string, whitespace, or a special label. Inspect raw values before deciding how to handle them. A failed numeric conversion is a diagnostic signal: inspect the original value and related fields before choosing a transformation.
+
+### Type versus meaning
+
+A stored dtype describes representation, not necessarily analytical meaning. For example, a 0/1 column may represent two categories even though it is numeric. Conversely, a numeric quantity stored as text may need conversion after its unusual values are understood.
+
+### Interview prompts
+
+- What is the unit of observation in this dataset, and how would you verify it?
+- Why should you distinguish a blank string from a missing value?
+- How do you investigate a numeric field that is stored as text without silently losing information?
+- What is the difference between a field's stored data type and its analytical role?

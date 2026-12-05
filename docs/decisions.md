@@ -17,3 +17,9 @@
 **Decision:** Leave the old notebooks in `D:\Customer Churn v0` and use them only as references.
 
 **Reason:** The project brief asks for a rebuild and preservation of the original files.
+
+## 2026-12-05 — Keep Phase 1 diagnostic
+
+**Decision:** The data-understanding notebook reports schema and quality diagnostics but does not alter the raw dataset or make cleaning choices.
+
+**Reason:** We need to inspect the evidence and understand unusual values before choosing how to handle them. This keeps data understanding separate from cleaning and avoids encoding unreviewed assumptions as transformations.

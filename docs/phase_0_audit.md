@@ -1,5 +1,7 @@
 # Previous project audit
 
+This document is a historical snapshot of the earlier project audit. Its descriptions of what was implemented or missing refer to the state at the time of that audit, not the current project status.
+
 Audit source: files in `D:\Customer Churn v0`. These originals have not been edited.
 
 Dataset source identified after the initial audit: [Telco Customer Churn on Kaggle by BlastChar](https://www.kaggle.com/datasets/blastchar/telco-customer-churn). Kaggle attributes its context to IBM Sample Data Sets and links to an IBM article about a newer version. Kaggle states “Data files © Original Authors”; redistribution terms and full provenance still need confirmation.

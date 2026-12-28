@@ -10,18 +10,20 @@
 
 ## Phases
 
-1. **Repository setup and audit** — audit previous work, establish structure, document data acquisition and project status. Initial setup and audit are documented; repository synchronization should be verified in Git.
-2. **Data understanding** — verify provenance, schema, target meaning, data types, missingness, uniqueness, and quality. In progress; see `notebooks/01_data_understanding.ipynb`. Run it from the repository root or `notebooks/`, review its outputs, and summarize verified evidence and unresolved questions in `docs/phase_1_data_understanding.md` before closing the phase.
-3. **Cleaning** — investigate issues and justify any transformations or exclusions.
-4. **EDA** — quantify churn rates with correct denominators and explore relevant numerical and categorical patterns.
-5. **Statistical analysis** — define hypotheses, check assumptions, report uncertainty and effect sizes, and distinguish practical from statistical importance.
-6. **Feature engineering** — establish leakage-safe preprocessing and investigate transformations and imbalance handling.
-7. **Model development** — define a split strategy, establish a baseline, and compare a small justified set of models.
-8. **Evaluation and interpretation** — evaluate relevant metrics and thresholds in the context of retention costs; interpret limitations.
-9. **Business recommendations** — connect supported findings to actions, trade-offs, and limitations.
+1. **Repository setup and audit — complete.** The prior project material was reviewed and the current project structure and acquisition notes were documented. See `docs/phase_0_audit.md` for the historical audit.
+2. **Data understanding — in progress.** The current local CSV has been checked and the evidence recorded in `docs/phase_1_data_understanding.md`. Rerunning the notebook from a clean kernel and resolving its machine-specific path remain outstanding; full source provenance is also unverified.
+3. **Cleaning — implemented; reproducibility follow-up remains.** The cleaning notebook documents the decisions and generates a cleaned CSV locally. It preserves all rows, converts `TotalCharges` to numeric, and leaves the 11 blank source values missing. Its export path is the notebook working directory, so later notebooks currently require the output to be saved under `data/processed/`.
+4. **EDA — implemented descriptively.** The EDA notebook contains saved comparisons and visualizations, including churn rates by customer and service groups. These are exploratory associations; inferential statistical analysis has not been completed.
+5. **Statistical analysis — not started.** Define hypotheses, check assumptions, report uncertainty and effect sizes, and distinguish practical from statistical importance.
+6. **Feature engineering — initial pipeline implemented.** Preprocessing is included in the modeling notebook's pipelines. Broader feature engineering and validation remain open.
+7. **Model development — initial work implemented.** A stratified split, logistic-regression baseline, and cross-validated comparisons with decision tree and random forest are in the modeling notebook.
+8. **Evaluation and interpretation — exploratory, not final.** The notebook includes threshold experiments and interpretation. The test set has been inspected during baseline and threshold analysis, so an independent final evaluation is still needed; the illustrative 70% recall target is not an approved business requirement.
+9. **Business recommendations — not complete.** Recommendations require validated findings and an agreed retention scenario and operating constraints.
+
+Notebook filenames and the notebook's internal "Phase 5" label are inherited project numbering and do not map one-to-one to this roadmap.
 
 ## Open questions
 
-- What is the original dataset source, collection period, and license or usage condition?
+- What were the dataset's collection period and original collection methodology?
 - What deployment scenario and intervention capacity would determine a useful prediction threshold?
-- Does the supplied GitHub repository already contain history or content that must be preserved? It has not yet been inspected successfully.
+- Can the dataset's sampling frame and current redistribution terms be independently confirmed?
